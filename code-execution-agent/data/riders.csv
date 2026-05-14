@@ -1,0 +1,21 @@
+rider_id,name,vehicle_type,city,total_deliveries
+D001,Rohan Bhatia,Bike,Mumbai,358
+D002,Anika Das,Scooter,Mumbai,181
+D003,Pooja Rao,Bicycle,Pune,1004
+D004,Pooja Verma,Scooter,Hyderabad,847
+D005,Lakshmi Sharma,EV Scooter,Hyderabad,62
+D006,Nikhil Iyer,EV Scooter,Hyderabad,1152
+D007,Rajesh Agarwal,Scooter,Hyderabad,499
+D008,Riya Rao,EV Scooter,Delhi,846
+D009,Karan Das,Scooter,Hyderabad,1933
+D010,Krishna Agarwal,Bike,Hyderabad,1262
+D011,Geeta Sharma,Bike,Hyderabad,327
+D012,Tanvi Kumar,Bike,Bangalore,826
+D013,Rohan Reddy,EV Scooter,Bangalore,741
+D014,Amit Joshi,EV Scooter,Bangalore,1759
+D015,Sai Chopra,Bike,Pune,156
+D016,Nikhil Nair,Bike,Delhi,1594
+D017,Vivaan Nair,Scooter,Delhi,1322
+D018,Ishaan Nair,Scooter,Hyderabad,1421
+D019,Ayaan Saxena,Scooter,Hyderabad,1482
+D020,Kavya Shah,Scooter,Pune,1293

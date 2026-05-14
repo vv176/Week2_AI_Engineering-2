@@ -1,0 +1,31 @@
+restaurant_id,name,cuisine,city,avg_rating
+R001,Spice Garden,Street Food,Bangalore,4.1
+R002,Tandoori Nights,Italian,Hyderabad,4.3
+R003,Wok Express,Street Food,Mumbai,4.2
+R004,Pizza Planet,Fast Food,Hyderabad,4.1
+R005,Burger Barn,North Indian,Bangalore,3.7
+R006,Biryani House,Street Food,Pune,4.2
+R007,Dosa Corner,Biryani,Hyderabad,4.0
+R008,Pasta Palace,Italian,Pune,4.0
+R009,Chaat Street,Chinese,Delhi,3.7
+R010,Sweet Tooth,Thai,Bangalore,3.4
+R011,Royal Kitchen,Italian,Bangalore,3.6
+R012,Dragon Bowl,Italian,Mumbai,3.2
+R013,Curry Leaf,Italian,Hyderabad,4.2
+R014,Grill Master,South Indian,Hyderabad,3.9
+R015,Noodle Bar,Thai,Mumbai,4.4
+R016,Kebab Factory,Street Food,Hyderabad,3.9
+R017,Rice Bowl,Chinese,Delhi,4.7
+R018,Shake Shack,South Indian,Hyderabad,3.6
+R019,Momos Hub,Pizza,Hyderabad,3.3
+R020,Sushi Point,Italian,Delhi,4.0
+R021,Dhaba Express,Desserts,Pune,4.9
+R022,Paneer Paradise,Thai,Bangalore,4.8
+R023,Rolls King,Desserts,Pune,4.6
+R024,Cake Walk,Pizza,Hyderabad,4.6
+R025,Tea Tales,Pizza,Hyderabad,4.7
+R026,Mughlai Mahal,Desserts,Hyderabad,3.6
+R027,Idli House,Italian,Bangalore,4.5
+R028,Wrap It Up,Pizza,Hyderabad,4.3
+R029,Frozen Delight,Fast Food,Hyderabad,3.3
+R030,Paratha Junction,Fast Food,Mumbai,3.7

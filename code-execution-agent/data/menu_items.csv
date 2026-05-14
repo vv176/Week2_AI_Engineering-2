@@ -1,0 +1,151 @@
+item_id,restaurant_id,item_name,price,category
+M001,R024,Garlic Naan,499,Main Course
+M002,R010,Mango Lassi,349,Starter
+M003,R030,Brownie,349,Combo
+M004,R030,Vada Pav,199,Combo
+M005,R007,Masala Dosa,349,Combo
+M006,R027,Pepperoni Pizza,79,Combo
+M007,R025,Brownie,399,Snack
+M008,R026,Garlic Naan,499,Snack
+M009,R026,Veg Biryani,179,Snack
+M010,R014,Pav Bhaji,79,Snack
+M011,R021,Momos,49,Beverage
+M012,R027,Prawn Fry,79,Beverage
+M013,R012,Tandoori Roti,449,Main Course
+M014,R014,Fried Rice,449,Snack
+M015,R021,French Fries,349,Snack
+M016,R025,Fish Curry,249,Beverage
+M017,R027,Chicken Wrap,149,Dessert
+M018,R028,Pepperoni Pizza,79,Dessert
+M019,R029,Hakka Noodles,129,Beverage
+M020,R019,Rajma Chawal,399,Beverage
+M021,R011,Butter Chicken,249,Dessert
+M022,R006,Prawn Fry,129,Dessert
+M023,R026,Cheeseburger,179,Dessert
+M024,R029,Aloo Paratha,449,Dessert
+M025,R018,Paneer Tikka,299,Main Course
+M026,R003,Pepperoni Pizza,449,Beverage
+M027,R016,Tiramisu,499,Main Course
+M028,R023,Fish Curry,399,Combo
+M029,R016,Hakka Noodles,499,Starter
+M030,R003,Cold Coffee,129,Beverage
+M031,R023,Pepperoni Pizza,149,Combo
+M032,R019,Pav Bhaji,249,Snack
+M033,R017,Chole Bhature,199,Combo
+M034,R018,Momos,179,Combo
+M035,R015,French Fries,149,Dessert
+M036,R008,Garlic Naan,449,Main Course
+M037,R011,Garlic Naan,449,Snack
+M038,R025,Fried Rice,129,Main Course
+M039,R024,Fish Curry,149,Combo
+M040,R019,Caesar Salad,349,Dessert
+M041,R004,Manchurian,149,Main Course
+M042,R012,Fried Rice,149,Starter
+M043,R023,Chocolate Cake,99,Dessert
+M044,R002,Chicken Biryani,299,Dessert
+M045,R023,Dal Makhani,399,Beverage
+M046,R004,Paneer Tikka,349,Dessert
+M047,R016,Fish Curry,249,Dessert
+M048,R006,Chicken Biryani,149,Beverage
+M049,R004,Masala Dosa,199,Beverage
+M050,R003,Paneer Wrap,399,Combo
+M051,R002,Samosa,99,Snack
+M052,R010,Gulab Jamun,129,Starter
+M053,R018,Rasgulla,349,Snack
+M054,R026,Rajma Chawal,129,Snack
+M055,R013,Hakka Noodles,249,Dessert
+M056,R028,Chicken Wrap,199,Dessert
+M057,R019,Rajma Chawal,49,Snack
+M058,R024,Mango Lassi,499,Main Course
+M059,R021,Pasta Alfredo,149,Combo
+M060,R003,Spring Roll,129,Main Course
+M061,R018,Masala Dosa,99,Starter
+M062,R014,Hakka Noodles,449,Snack
+M063,R016,Cold Coffee,49,Main Course
+M064,R010,Cold Coffee,449,Beverage
+M065,R003,Margherita Pizza,149,Combo
+M066,R019,Manchurian,199,Starter
+M067,R018,Margherita Pizza,399,Main Course
+M068,R030,French Fries,99,Starter
+M069,R002,Spring Roll,499,Dessert
+M070,R020,Paneer Wrap,149,Beverage
+M071,R004,Tandoori Roti,449,Dessert
+M072,R023,Idli Sambar,149,Snack
+M073,R018,Prawn Fry,249,Starter
+M074,R020,Veg Biryani,199,Combo
+M075,R011,Aloo Paratha,149,Starter
+M076,R003,Margherita Pizza,399,Snack
+M077,R019,Butter Chicken,499,Combo
+M078,R027,French Fries,349,Starter
+M079,R025,Fried Rice,249,Snack
+M080,R021,Hakka Noodles,149,Main Course
+M081,R019,Chai,399,Beverage
+M082,R003,Fish Curry,179,Beverage
+M083,R011,Ice Cream Sundae,399,Starter
+M084,R028,Spring Roll,179,Beverage
+M085,R023,Prawn Fry,149,Combo
+M086,R013,Tiramisu,49,Beverage
+M087,R003,Ice Cream Sundae,149,Dessert
+M088,R004,Idli Sambar,299,Starter
+M089,R022,Chocolate Cake,249,Beverage
+M090,R002,Manchurian,299,Dessert
+M091,R020,Prawn Fry,399,Beverage
+M092,R025,Chicken Biryani,129,Dessert
+M093,R018,Dal Makhani,149,Beverage
+M094,R029,Prawn Fry,79,Starter
+M095,R021,Aloo Paratha,499,Main Course
+M096,R023,Spring Roll,149,Snack
+M097,R001,Tiramisu,199,Starter
+M098,R008,Garlic Naan,249,Starter
+M099,R021,Samosa,249,Combo
+M100,R010,Mushroom Soup,449,Dessert
+M101,R014,Fish Curry,249,Main Course
+M102,R015,Tiramisu,99,Beverage
+M103,R007,Aloo Paratha,299,Combo
+M104,R029,Dal Makhani,79,Dessert
+M105,R025,Rasgulla,179,Snack
+M106,R009,Paneer Tikka,149,Combo
+M107,R010,Chicken Wrap,349,Combo
+M108,R016,Samosa,249,Snack
+M109,R016,Chole Bhature,179,Snack
+M110,R025,Chocolate Cake,199,Beverage
+M111,R030,Ice Cream Sundae,129,Combo
+M112,R008,Paneer Wrap,199,Main Course
+M113,R028,Rasgulla,49,Dessert
+M114,R024,Fish Curry,449,Beverage
+M115,R013,Samosa,249,Starter
+M116,R005,Mushroom Soup,349,Dessert
+M117,R028,Mango Lassi,249,Starter
+M118,R017,Tandoori Roti,49,Combo
+M119,R005,Rasgulla,399,Main Course
+M120,R003,Fish Curry,499,Dessert
+M121,R011,Rajma Chawal,449,Beverage
+M122,R021,Gulab Jamun,179,Combo
+M123,R028,Chocolate Cake,199,Dessert
+M124,R021,Prawn Fry,299,Starter
+M125,R020,Masala Dosa,129,Combo
+M126,R022,Cold Coffee,129,Combo
+M127,R003,Chai,79,Combo
+M128,R023,Mango Lassi,249,Main Course
+M129,R023,Brownie,49,Starter
+M130,R011,Chicken Biryani,149,Dessert
+M131,R012,Chai,99,Main Course
+M132,R017,Rasgulla,349,Combo
+M133,R026,Fried Rice,99,Main Course
+M134,R003,Rajma Chawal,199,Snack
+M135,R022,Pepperoni Pizza,249,Snack
+M136,R005,Margherita Pizza,249,Combo
+M137,R009,Tandoori Roti,149,Combo
+M138,R001,Tandoori Roti,149,Combo
+M139,R018,Spring Roll,79,Beverage
+M140,R012,Chicken Wrap,149,Combo
+M141,R014,Cheeseburger,249,Dessert
+M142,R007,Vada Pav,249,Starter
+M143,R008,Vada Pav,349,Dessert
+M144,R019,Cold Coffee,449,Dessert
+M145,R001,Idli Sambar,149,Starter
+M146,R019,Chicken Biryani,349,Combo
+M147,R016,Cold Coffee,499,Main Course
+M148,R020,Chole Bhature,129,Combo
+M149,R007,Rajma Chawal,149,Combo
+M150,R025,Dal Makhani,399,Starter
